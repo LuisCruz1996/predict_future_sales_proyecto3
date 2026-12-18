@@ -12,8 +12,8 @@ como submódulos de git.
 
 | # | Entregable | Enlace |
 |---|---|---|
-| 1 | Repositorio del API (FastAPI) | [predict_future_sales_api](https://github.com/LuisCruz1996/predict_future_sales_api) · submódulo [`api/`](api) |
-| 2 | Repositorio de la web app (Streamlit) | [predict_future_sales_webapp](https://github.com/LuisCruz1996/predict_future_sales_webapp) · submódulo [`webapp/`](webapp) |
+| 1 | Repositorio del API (FastAPI) | [predict_future_sales_api](https://github.com/LuisCruz1996/predict_future_sales_api) · submódulo `api/` |
+| 2 | Repositorio de la web app (Streamlit) | [predict_future_sales_webapp](https://github.com/LuisCruz1996/predict_future_sales_webapp) · submódulo `webapp/` |
 | 3 | Capturas de evidencia | [Evidencia de funcionamiento](https://github.com/LuisCruz1996/predict_future_sales_webapp#evidencia-de-funcionamiento) en el README de la web app |
 
 ## Arquitectura
